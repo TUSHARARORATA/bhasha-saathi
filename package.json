@@ -1,0 +1,12 @@
+{
+  "name": "bhasha-saathi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Everyday Kannada for your first month in Bengaluru",
+  "scripts": {
+    "test": "node --test test/",
+    "start": "node scripts/serve.mjs 8139"
+  },
+  "license": "MIT"
+}
