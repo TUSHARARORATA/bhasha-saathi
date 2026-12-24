@@ -17,7 +17,7 @@ water isn't coming. Bhasha Saathi teaches those lines first, in the way people a
 
 ## Try it
 
-- Live: _add the GitHub Pages link here after publishing_
+- Live: https://tushararorata.github.io/bhasha-saathi/
 - Locally: `npm start` and open http://127.0.0.1:8139 (Node 18+, no installs needed)
 - Tests: `npm test` (Node's built-in test runner, 8 tests)
 
